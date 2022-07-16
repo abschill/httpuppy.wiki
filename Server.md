@@ -1,4 +1,6 @@
-# `useServer`
+# `useServer(options)`
+
+## [Options](https://github.com/webpuppy/httpuppy/wiki/Configuration)
 
 ## returns [`HTTPServer`](https://github.com/webpuppy/httpuppy/blob/workspaces/packages/httpuppy-types/src/server.ts#L63)
 
