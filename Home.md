@@ -33,5 +33,5 @@ npx httpuppy --serve path/to/files
 
 create static dev server which is mounted at `path/to/files` by default on port 3000
 
-[Examples](https://github.com/webpuppy/httpuppy/wiki/Examples)
-[Wiki](https://github.com/webpuppy/httpuppy/wiki/)
+- [Examples](https://github.com/webpuppy/httpuppy/wiki/Examples)
+- [Wiki](https://github.com/webpuppy/httpuppy/wiki/)
