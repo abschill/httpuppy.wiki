@@ -4,6 +4,18 @@
 
 ## Methods
 
-`static(href, path)` | serves `path` relative to local fs at `href` on server
+- `static(href, path)` 
 
-`use(url, (req, res) => cb(req, res)` | middleware handler for given url
+serves `path` relative to local fs at `href` on server
+
+- `use(url, (req, res) => cb(req, res)`
+
+middleware handler for given url
+
+- `start()` 
+
+starts the server
+
+- `stop()`
+
+stops the server
