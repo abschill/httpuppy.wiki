@@ -1,6 +1,6 @@
 # `useServer`
 
-## returns [`HTTPServer`](https://github.com/webpuppy/httpuppy/blob/workspaces/packages/httpuppy/src/internal/types/index.ts#L22)
+## returns [`HTTPServer`](https://github.com/webpuppy/httpuppy/blob/workspaces/packages/httpuppy-types/src/server.ts#L63)
 
 ## Methods
 
