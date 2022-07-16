@@ -53,3 +53,52 @@ router.use('/', (req, res) => console.log(req.url));
 server.start(); 
 ```
 
+## clustered mode
+
+clustered mode will allow your server to utilize multiple cores available on your system to speed up your requests. If you'd like to enable this, make sure to set `clustered: true` in your config, programmatic or cli it will be available.
+```js
+const app = useServer({
+	...
+	clustered: true
+	...
+});
+```
+
+## handling form data
+
+```js
+const { useServer, useRouter } = require('httpuppy');
+
+const app = useServer({
+	...
+});
+
+const router = useRouter(app);
+
+router.post('/api/v1/thing', (req, res) => {
+	console.log(req.body) // json format: { foo: 'bar' }
+	// do something with body and respond
+});
+
+app.start();
+
+```
+
+async support
+```js
+const { useServer, useRouter } = require('httpuppy');
+
+const app = useServer({
+	port: 3000
+});
+const router = useRouter(app);
+
+router.post('/api/v1/thing', async(req, res) => {
+	// await something
+	console.log(req.body) // json format: { foo: 'bar' }
+	// do something with body and respond
+});
+
+app.start();
+
+```
