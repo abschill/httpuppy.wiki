@@ -22,4 +22,4 @@ export interface HTTPServerOptions {
 }
 ```
 
-[located here](https://github.com/webpuppy/httpuppy/blob/workspaces/packages/httpuppy/src/internal/types/server.ts)
+[located here](https://github.com/webpuppy/httpuppy/blob/workspaces/packages/httpuppy-types/src/server.ts#L36)
