@@ -1,7 +1,5 @@
 # HTTPuppy <img src="https://github.com/webpuppy/httpuppy/blob/b9ff9a51933fe183f35620cdfa7c3fdc2be6c4bb/.assets/logo.png" width="128" height="128" align="right">
 
-![](https://github.com/webpuppy/httpuppy/raw/workspaces/.assets/logo.png)
-
 A simple & speedy abstraction layer for node web servers :dog:
 
 ## Features
