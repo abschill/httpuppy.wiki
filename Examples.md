@@ -49,6 +49,12 @@ router.use('/', (req, res) => console.log(req.url));
 server.start(); 
 ```
 
+## Dynamic Routing
+
+```js
+router.get('/:route', (req, res) => res.send({ msg: req.params.route });
+```
+
 ## clustered mode
 
 clustered mode will allow your server to utilize multiple cores available on your system to speed up your requests. If you'd like to enable this, make sure to set `clustered: true` in your config, programmatic or cli it will be available.
