@@ -3,15 +3,27 @@
 ## Serve Static Directory - commonjs
 ```js
 const { useServer } = require('httpuppy');
-const server = useServer({ port: 3000 });
-server.static('/'. 'path-to-files').then(_ => server.start());
+const server = useServer({
+  port: 3001
+});
+
+server.static('/', './static-files');
+
+server.start();
+
 ```
 
 ## Serve Static Directory - ESM/ts
 ```js
 import { useServer } from 'httpuppy';
-const server = useServer({ port: 3000 });
-server.static('/'. 'path-to-files').then(_ => server.start());
+
+const server = useServer({
+  port: 3000
+});
+server.static('/static', './static-server-test');
+
+server.start();
+
 ```
 
 ## Custom Router
@@ -28,7 +40,7 @@ server.start();
 const { useServer, useRouter } = require('httpuppy');
 
 const app = useServer({
-	port: 3000
+  port: 3000
 });
 
 app.static('/', './path/to/content'); //serve arg[1] at the arg[0] href
